@@ -93,7 +93,7 @@ This repository covers a wide range of algorithms from basic to advanced, helpin
 
 ## 🛠️ Tech Stack
 
-* Language:Java, Python, JavaScript, TypeScript
+* Language: Python
 * Tools: Git, GitHub
 
 ---
